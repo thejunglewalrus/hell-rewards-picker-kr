@@ -1,0 +1,56 @@
+{
+  "what": "Average trade price in Korea for one full day, Gold per single item. Source: Smilegate Lost Ark Open API.",
+  "date": "2027-01-01",
+  "checked_at": "2027-01-02T07:00:07Z",
+  "old_after_days": 3,
+  "items": {
+    "destruction-stone-of-life": {
+      "game_id": 66420011,
+      "average": 24.3,
+      "trades": 17768966,
+      "bundle": 1
+    },
+    "guardian-stone-of-life": {
+      "game_id": 66420012,
+      "average": 2.7,
+      "trades": 34957922,
+      "bundle": 1
+    },
+    "lumenter-fusion-material": {
+      "game_id": 66420015,
+      "average": 113.7,
+      "trades": 2004979,
+      "bundle": 1
+    },
+    "great-ember": {
+      "game_id": 66420013,
+      "average": 536.6,
+      "trades": 276171,
+      "bundle": 1
+    },
+    "great-needle": {
+      "game_id": 66420014,
+      "average": 266.0,
+      "trades": 238286,
+      "bundle": 1
+    },
+    "growth-coin-1": {
+      "game_id": 66112802,
+      "average": 6.2,
+      "trades": 7216016,
+      "bundle": 1
+    },
+    "accessory-magick-core": {
+      "game_id": 66420001,
+      "average": 269.8,
+      "trades": 5474909,
+      "bundle": 1
+    },
+    "artifact-magick-core": {
+      "game_id": 66420003,
+      "average": 738.9,
+      "trades": 1428066,
+      "bundle": 1
+    }
+  }
+}
